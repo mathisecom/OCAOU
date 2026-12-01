@@ -18,7 +18,8 @@
           "settings": {
             "libelle": "Gourde + Lunchbox",
             "badge": "DUO MIAM",
-            "prix": 3992,
+            "prix": 4990,
+            "prix_base": 4990,
             "produits": "lunch-box",
             "nom_offre": "Duo Miam",
             "cadeau_1": "poignee-nomade",
@@ -27,8 +28,7 @@
             "cadeau_2": "",
             "cadeau_2_texte": "",
             "cadeau_2_valeur": false,
-            "vignette_cadeau": false,
-            "prix_base": 4990
+            "vignette_cadeau": false
           }
         },
         "formule_3": {
@@ -36,7 +36,8 @@
           "settings": {
             "libelle": "+ Les couverts",
             "badge": "COFFRET PREMIER REPAS",
-            "prix": 5592,
+            "prix": 6990,
+            "prix_base": 6990,
             "produits": "lunch-box, couverts",
             "nom_offre": "Kit Repas Nomade + couverts",
             "cadeau_1": "pochon",
@@ -45,8 +46,7 @@
             "cadeau_2": "poignee-nomade",
             "cadeau_2_texte": "Poignée nomade offerte",
             "cadeau_2_valeur": true,
-            "vignette_cadeau": false,
-            "prix_base": 6990
+            "vignette_cadeau": false
           }
         },
         "formule_4": {
@@ -54,7 +54,8 @@
           "settings": {
             "libelle": "+ Sac isotherme",
             "badge": "KIT REPAS COMPLET",
-            "prix": 7972,
+            "prix": 9990,
+            "prix_base": 9990,
             "produits": "lunch-box, couverts, sac-isotherme",
             "nom_offre": "Kit Repas Nomade complet",
             "cadeau_1": "poignee-nomade",
@@ -63,8 +64,7 @@
             "cadeau_2": "pochon",
             "cadeau_2_texte": "Pochon O’CAOU offert",
             "cadeau_2_valeur": true,
-            "vignette_cadeau": true,
-            "prix_base": 9990
+            "vignette_cadeau": true
           }
         },
         "accordeon_1": {
