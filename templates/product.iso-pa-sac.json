@@ -18,7 +18,8 @@
           "settings": {
             "libelle": "Duo Essentiel",
             "badge": "Le préféré",
-            "prix": 7120,
+            "prix": 8900,
+            "prix_base": 8900,
             "produits": "gourde",
             "nom_offre": "Duo Essentiel",
             "cadeau_1": "poignee-nomade",
@@ -27,8 +28,7 @@
             "cadeau_2": "",
             "cadeau_2_texte": "",
             "cadeau_2_valeur": false,
-            "vignette_cadeau": true,
-            "prix_base": 8900
+            "vignette_cadeau": true
           }
         },
         "formule_3": {
@@ -36,7 +36,8 @@
           "settings": {
             "libelle": "Duo Pratique",
             "badge": "",
-            "prix": 7920,
+            "prix": 9900,
+            "prix_base": 9900,
             "produits": "cabas-ocaou",
             "nom_offre": "Duo Pratique",
             "cadeau_1": "pochon",
@@ -45,8 +46,7 @@
             "cadeau_2": "",
             "cadeau_2_texte": "",
             "cadeau_2_valeur": false,
-            "vignette_cadeau": true,
-            "prix_base": 9900
+            "vignette_cadeau": true
           }
         },
         "accordeon_1": {
