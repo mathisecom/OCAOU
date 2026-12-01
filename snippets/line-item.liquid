@@ -104,13 +104,14 @@ Supported variables
       {%- endif -%}
     </div>
 
-    {%- if line_item.line_level_discount_allocations != blank -%}
+    {%- comment -%} Une remise à 0 € (le sac qui déclenche la pochette offerte) ne s'affiche pas. {%- endcomment -%}{%- assign nb_remises = 0 -%}{%- for d in line_item.line_level_discount_allocations -%}{%- if d.amount > 0 -%}{%- assign nb_remises = nb_remises | plus: 1 -%}{%- endif -%}{%- endfor -%}
+    {%- if nb_remises > 0 -%}
       <ul class="contents" role="list">
-        {%- for discount_allocation in line_item.line_level_discount_allocations -%}
+        {%- for discount_allocation in line_item.line_level_discount_allocations -%}{%- if discount_allocation.amount > 0 -%}
           <li class="badge">
             {%- render 'icon' with 'discount' -%} {{ discount_allocation.discount_application.title }} (-{{ discount_allocation.amount | money }})
           </li>
-        {%- endfor -%}
+        {%- endif -%}{%- endfor -%}
       </ul>
     {%- endif -%}
   </div>
