@@ -141,7 +141,7 @@
         "titre_une_ligne": false,
         "texte": "Pour tout achat d’un sac à dos ou d’un coffret cadeau",
         "bouton_texte": "Je choisis ma pochette",
-        "bouton_url": "shopify://products/sac-ocaou",
+        "bouton_url": "shopify://collections/les-coffrets",
         "voile": 25
       }
     },
