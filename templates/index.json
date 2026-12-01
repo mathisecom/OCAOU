@@ -136,10 +136,10 @@
         "cadrage": "center",
         "cadrage_mobile": "center",
         "accroche": "",
-        "titre": "1 coffret cadeau = 1 pochette OFFERTE           1 sac à dos = 1 pochette OFFERTE",
+        "titre": "1 POCHETTE OFFERTE",
         "titre_taille": "grand",
         "titre_une_ligne": false,
-        "texte": "",
+        "texte": "Pour tout achat d’un sac à dos ou d’un coffret cadeau",
         "bouton_texte": "Je choisis ma pochette",
         "bouton_url": "shopify://products/sac-ocaou",
         "voile": 25
