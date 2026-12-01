@@ -60,6 +60,8 @@
         "products": [],
         "product_card_background": "#f2f2f2",
         "product_card_text_color": "",
+        "cadeau_actif": true,
+        "cadeau_titre": "Choisissez votre cadeau",
         "iso_suggestions_enabled": true,
         "iso_suggestions_title": "Ils vont si bien ensemble"
       }

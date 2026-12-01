@@ -64,7 +64,6 @@
         "m_paiement",
         "m_retour"
       ],
-      "disabled": true,
       "settings": {
         "duree": 6,
         "onglet_actif": true,
@@ -88,6 +87,7 @@
       "blocks": {
         "message_NbnDJQ": {
           "type": "message",
+          "disabled": true,
           "settings": {
             "text": "✨ BLACK FRIDAY - 20% SUR TOUT LE SITE DU 23 AU 30 NOVEMBRE ! ✨",
             "icon": "none",
