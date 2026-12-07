@@ -130,19 +130,19 @@
       "type": "iso-pa-banner",
       "name": "Bandeau",
       "settings": {
-        "image": "shopify://shop_images/Pour_tout_achat_contenant_1_sac_a_dos_1_pochette_offerte_au_choix_copie_8.png",
+        "image": "shopify://shop_images/Collection_bebe_o_caou_de_Noel.png",
         "alt": "",
         "hauteur": "haute",
         "cadrage": "center",
         "cadrage_mobile": "center",
-        "accroche": "",
-        "titre": "",
+        "accroche": "NOËL AVANT L'HEURE",
+        "titre": "-25% SUR TOUT LE SITE",
         "titre_taille": "grand",
         "titre_une_ligne": false,
-        "texte": "",
-        "bouton_texte": "Je découvre",
+        "texte": "Des cadeaux malins jusqu'au 15 décembre.",
+        "bouton_texte": "Je profite des offres",
         "bouton_url": "shopify://collections/all",
-        "voile": 25
+        "voile": 15
       }
     },
     "iso_pa_banner_N9qJah": {
