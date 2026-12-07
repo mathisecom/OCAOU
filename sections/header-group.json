@@ -64,6 +64,7 @@
         "m_paiement",
         "m_retour"
       ],
+      "disabled": true,
       "settings": {
         "duree": 6,
         "onglet_actif": true,
@@ -87,9 +88,8 @@
       "blocks": {
         "message_NbnDJQ": {
           "type": "message",
-          "disabled": true,
           "settings": {
-            "text": "✨ BLACK FRIDAY - 20% SUR TOUT LE SITE DU 23 AU 30 NOVEMBRE ! ✨",
+            "text": "🎄OFFRE NOËL -25% SUR TOUT LE SITE JUSQU'AU 15 DÉC ! ✨",
             "icon": "none",
             "action": "none",
             "url": "shopify://collections/all",
@@ -109,10 +109,10 @@
         "onglet_url": "",
         "onglet_js": "",
         "onglet_mobile": true,
-        "onglet_fond": "#000000",
+        "onglet_fond": "#151515",
         "onglet_couleur": "#ffffff",
-        "bg_color": "#151515",
-        "text_color": "#f3ede2",
+        "bg_color": "#F4EDE1",
+        "text_color": "#151515",
         "icon_bg_color": "#ffffff",
         "icon_color": "#af6c67",
         "font_size_desktop": 13,
