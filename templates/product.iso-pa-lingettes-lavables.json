@@ -18,7 +18,7 @@
           "settings": {
             "titre": "Dimensions (en cm)",
             "icones": "",
-            "contenu": "<ul><li>Pochette de transport 17x19cm</li><li>Lingettes : 20x20cm</li></ul>"
+            "contenu": "<ul><li>Pochette de transport 17x19cm</li><li>4x Lingettes&nbsp;: 20x20cm</li></ul>"
           }
         },
         "accordeon_2": {
@@ -88,7 +88,7 @@
       "settings": {
         "accroche": "",
         "titre": "{titre} en vidéo",
-        "bg_color": "#FFFFFF",
+        "bg_color": "#ffffff",
         "filet": false,
         "mf_namespace": "custom",
         "mf_key": "product_videos"
