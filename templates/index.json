@@ -130,18 +130,18 @@
       "type": "iso-pa-banner",
       "name": "Bandeau",
       "settings": {
-        "image": "shopify://shop_images/Collage_de_sacs_et_organiseurs_assortis.png",
+        "image": "shopify://shop_images/Pour_tout_achat_contenant_1_sac_a_dos_1_pochette_offerte_au_choix_copie_8.png",
         "alt": "",
         "hauteur": "haute",
         "cadrage": "center",
         "cadrage_mobile": "center",
         "accroche": "",
-        "titre": "1 POCHETTE OFFERTE",
+        "titre": "",
         "titre_taille": "grand",
         "titre_une_ligne": false,
-        "texte": "Pour tout achat d’un sac à dos ou d’un coffret cadeau du 1 au 7 déc",
-        "bouton_texte": "Je choisis ma pochette",
-        "bouton_url": "shopify://collections/les-coffrets",
+        "texte": "",
+        "bouton_texte": "Je découvre",
+        "bouton_url": "shopify://collections/all",
         "voile": 25
       }
     },
