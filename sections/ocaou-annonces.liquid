@@ -143,7 +143,6 @@
     /* Éditeur, thème brouillon ou ?popup-test : tout reste affiché pour pouvoir tester */
     var editeur = !!(window.Shopify && window.Shopify.designMode) || '{{ theme.role }}' !== 'main' || /[?&]popup-test(=|&|$)/.test(location.search);
 
-    function inscrit() { try { return !!localStorage.getItem('ocaou:popup-remise:inscrit'); } catch (e) { return false; } }
     function popupDispo() { return !!(window.ocaouPopupRemise && window.ocaouPopupRemise.ouvrir); }
     function ouvrirPopup() { if (popupDispo()) window.ocaouPopupRemise.ouvrir(); }
     function lancerJs(code) { try { (new Function(code))(); } catch (e) { if (window.console) console.error('Annonce : JavaScript invalide', e); } }
@@ -158,7 +157,8 @@
     }
 
     function demarrer() {
-      var masquerPopup = !editeur && (!popupDispo() || inscrit());
+      /* L'onglet reste visible pour un visiteur déjà inscrit (10/12) : la popup lui signale l'adresse déjà inscrite */
+      var masquerPopup = !editeur && !popupDispo();
 
       if (zone) {
         brancher(zone);

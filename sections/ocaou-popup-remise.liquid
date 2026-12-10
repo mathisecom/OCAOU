@@ -1,20 +1,25 @@
 {%- comment -%}
   O'CAOU 16/10 : popup d'inscription, 10 % sur la première commande.
   Se déclenche après quelques secondes de navigation cumulées (pas à l'arrivée), jamais devant la bannière cookies.
-  Inscrit = tag « newsletter » + « popup-remise » (le second sert de déclencheur au mail du code, côté Brevo).
+  Inscrit = tag « newsletter » + « popup-remise » (le second sert à retrouver les inscrits de la popup).
   Réglage « Actif » décoché : rien ne s'affiche pour les visiteurs. Test : ajouter ?popup-test à l'adresse d'une page.
 {%- endcomment -%}
 {%- unless request.page_type == 'captcha' or request.page_type == 'password' or request.page_type == 'cart' or customer and theme.role == 'main' -%}
   {%- assign envoye = false -%}
   {%- assign en_erreur = false -%}
+  {%- assign deja = false -%}
   {%- capture _temporaire -%}
     {%- form 'customer', id: 'ocaou-pr-form' -%}
       {%- assign envoye = form.posted_successfully? -%}
-      {%- if form.errors -%}{%- assign en_erreur = true -%}{%- endif -%}
+      {%- if form.errors -%}
+        {%- comment -%} Adresse déjà connue de Shopify : message dédié, pas « adresse non valide » {%- endcomment -%}
+        {%- assign msg_mail = form.errors.messages['email'] | append: '' | downcase -%}
+        {%- if msg_mail contains 'taken' or msg_mail contains 'already' or msg_mail contains 'déjà' or msg_mail contains 'utilis' -%}{%- assign deja = true -%}{%- else -%}{%- assign en_erreur = true -%}{%- endif -%}
+      {%- endif -%}
     {%- endform -%}
   {%- endcapture -%}
 
-  <div id="ocaou-pr" class="ocaou-pr" data-actif="{{ section.settings.actif }}" data-delai="{{ section.settings.delai }}" {% if envoye %}data-envoye{% elsif en_erreur %}data-erreur{% endif %}>
+  <div id="ocaou-pr" class="ocaou-pr" data-actif="{{ section.settings.actif }}" data-delai="{{ section.settings.delai }}" {% if envoye %}data-envoye{% elsif deja %}data-deja{% elsif en_erreur %}data-erreur{% endif %}>
     <dialog class="ocaou-pr__dialog" aria-labelledby="ocaou-pr-titre">
       <div class="ocaou-pr__corps">
         <h2 id="ocaou-pr-titre" class="ocaou-pr__titre">{{ section.settings.titre }}</h2>
@@ -23,6 +28,8 @@
         {%- form 'customer', id: 'ocaou-pr-form', class: 'ocaou-pr__form' -%}
           {%- if form.posted_successfully? -%}
             <p class="ocaou-pr__merci" role="status">{{ section.settings.merci }}</p>
+          {%- elsif deja -%}
+            <p class="ocaou-pr__merci" role="status">{{ section.settings.deja }}</p>
           {%- else -%}
             {%- if form.errors -%}
               <p class="ocaou-pr__erreur" role="alert">{{ section.settings.erreur }}</p>
@@ -157,6 +164,7 @@
       });
 
       if (racine.hasAttribute('data-envoye')) { ecrire(localStorage, K_INSCRIT, '1'); ouvrir(); return; }
+      if (racine.hasAttribute('data-deja')) { ecrire(localStorage, K_INSCRIT, '1'); ouvrir(); return; }
       if (racine.hasAttribute('data-erreur')) { ouvrir(); return; }
 
       if (!test) {
@@ -201,6 +209,7 @@
     { "type": "text", "id": "bouton", "label": "Bouton", "default": "Je m'inscris" },
     { "type": "textarea", "id": "mention", "label": "Mention", "default": "En vous inscrivant, vous acceptez de recevoir nos nouveautés et nos bons plans par mail. Vous pouvez vous désinscrire à tout moment." },
     { "type": "text", "id": "merci", "label": "Message de confirmation", "default": "Merci, votre code arrive par mail." },
+    { "type": "text", "id": "deja", "label": "Message si l'adresse est déjà inscrite", "default": "Cette adresse est déjà inscrite. Votre code : OCAOU10, à saisir au paiement." },
     { "type": "text", "id": "erreur", "label": "Message d'erreur", "default": "Adresse non valide. Vérifiez-la et réessayez." }
   ]
 }
