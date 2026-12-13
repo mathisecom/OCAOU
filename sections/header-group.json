@@ -86,13 +86,13 @@
     "ocaou_annonces_rELA7X": {
       "type": "ocaou-annonces",
       "blocks": {
-        "message_rrqJRF": {
+        "message_NbnDJQ": {
           "type": "message",
           "settings": {
-            "text": "🎄 Commandez avant le 21 décembre pour une livraison à domicile avant Noël !",
+            "text": "🎄OFFRE NOËL -25% SUR TOUT LE SITE JUSQU'AU 15 DÉC ! ✨",
             "icon": "none",
             "action": "none",
-            "url": "",
+            "url": "shopify://collections/all",
             "js": ""
           }
         },
@@ -106,21 +106,21 @@
             "js": ""
           }
         },
-        "message_NbnDJQ": {
+        "message_rrqJRF": {
           "type": "message",
           "settings": {
-            "text": "🎄OFFRE NOËL -25% SUR TOUT LE SITE JUSQU'AU 15 DÉC ! ✨",
+            "text": "🎄 Commandez avant le 21 décembre pour une livraison à domicile avant Noël !",
             "icon": "none",
             "action": "none",
-            "url": "shopify://collections/all",
+            "url": "",
             "js": ""
           }
         }
       },
       "block_order": [
-        "message_rrqJRF",
+        "message_NbnDJQ",
         "message_dkyAFH",
-        "message_NbnDJQ"
+        "message_rrqJRF"
       ],
       "name": "Barre d'annonces",
       "settings": {
