@@ -86,6 +86,26 @@
     "ocaou_annonces_rELA7X": {
       "type": "ocaou-annonces",
       "blocks": {
+        "message_rrqJRF": {
+          "type": "message",
+          "settings": {
+            "text": "🎄 Commandez avant le 21 décembre pour une livraison à domicile avant Noël !",
+            "icon": "none",
+            "action": "none",
+            "url": "",
+            "js": ""
+          }
+        },
+        "message_dkyAFH": {
+          "type": "message",
+          "settings": {
+            "text": "🎄 Commandez avant le 18 décembre pour une livraison en point relais avant Noël !",
+            "icon": "none",
+            "action": "none",
+            "url": "",
+            "js": ""
+          }
+        },
         "message_NbnDJQ": {
           "type": "message",
           "settings": {
@@ -98,6 +118,8 @@
         }
       },
       "block_order": [
+        "message_rrqJRF",
+        "message_dkyAFH",
         "message_NbnDJQ"
       ],
       "name": "Barre d'annonces",
@@ -111,7 +133,7 @@
         "onglet_mobile": true,
         "onglet_fond": "#151515",
         "onglet_couleur": "#ffffff",
-        "bg_color": "#F4EDE1",
+        "bg_color": "#f4ede1",
         "text_color": "#151515",
         "icon_bg_color": "#ffffff",
         "icon_color": "#af6c67",
