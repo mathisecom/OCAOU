@@ -14,6 +14,16 @@
     "ocaou_annonces": {
       "type": "ocaou-annonces",
       "blocks": {
+        "message_xbTPLw": {
+          "type": "message",
+          "settings": {
+            "text": "🎄Livraison offerte en point relais jusqu'au 23 décembre ✨",
+            "icon": "none",
+            "action": "none",
+            "url": "",
+            "js": ""
+          }
+        },
         "m_newsletter": {
           "type": "message",
           "settings": {
@@ -59,12 +69,12 @@
         }
       },
       "block_order": [
+        "message_xbTPLw",
         "m_newsletter",
         "m_livraison",
         "m_paiement",
         "m_retour"
       ],
-      "disabled": true,
       "settings": {
         "duree": 6,
         "onglet_actif": true,
@@ -85,43 +95,6 @@
     },
     "ocaou_annonces_rELA7X": {
       "type": "ocaou-annonces",
-      "blocks": {
-        "message_NbnDJQ": {
-          "type": "message",
-          "settings": {
-            "text": "🎄OFFRE NOËL -25% SUR TOUT LE SITE JUSQU'AU 15 DÉC ! ✨",
-            "icon": "none",
-            "action": "none",
-            "url": "shopify://collections/all",
-            "js": ""
-          }
-        },
-        "message_dkyAFH": {
-          "type": "message",
-          "settings": {
-            "text": "🎄 Commandez avant le 18 décembre pour une livraison en point relais avant Noël !",
-            "icon": "none",
-            "action": "none",
-            "url": "",
-            "js": ""
-          }
-        },
-        "message_rrqJRF": {
-          "type": "message",
-          "settings": {
-            "text": "🎄 Commandez avant le 21 décembre pour une livraison à domicile avant Noël !",
-            "icon": "none",
-            "action": "none",
-            "url": "",
-            "js": ""
-          }
-        }
-      },
-      "block_order": [
-        "message_NbnDJQ",
-        "message_dkyAFH",
-        "message_rrqJRF"
-      ],
       "name": "Barre d'annonces",
       "settings": {
         "duree": 6,
@@ -168,22 +141,6 @@
     },
     "ocaou_annonces_BxD4hR": {
       "type": "ocaou-annonces",
-      "blocks": {
-        "message_Jdn6bY": {
-          "type": "message",
-          "disabled": true,
-          "settings": {
-            "text": "🚚 Livraison offerte en France en POINT RELAIS jusqu'au 16 NOVEMBRE  🎁",
-            "icon": "none",
-            "action": "none",
-            "url": "",
-            "js": ""
-          }
-        }
-      },
-      "block_order": [
-        "message_Jdn6bY"
-      ],
       "name": "Barre d'annonces",
       "settings": {
         "duree": 6,
