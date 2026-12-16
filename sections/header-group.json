@@ -14,22 +14,22 @@
     "ocaou_annonces": {
       "type": "ocaou-annonces",
       "blocks": {
-        "message_xbTPLw": {
-          "type": "message",
-          "settings": {
-            "text": "🎄Livraison offerte en point relais jusqu'au 23 décembre ✨",
-            "icon": "none",
-            "action": "none",
-            "url": "",
-            "js": ""
-          }
-        },
         "m_newsletter": {
           "type": "message",
           "settings": {
             "text": "Inscrivez-vous à notre newsletter et profitez de -10 %",
             "icon": "none",
             "action": "popup",
+            "url": "",
+            "js": ""
+          }
+        },
+        "message_xbTPLw": {
+          "type": "message",
+          "settings": {
+            "text": "🎄Livraison offerte en point relais jusqu'au 23 décembre ✨",
+            "icon": "none",
+            "action": "none",
             "url": "",
             "js": ""
           }
@@ -69,8 +69,8 @@
         }
       },
       "block_order": [
-        "message_xbTPLw",
         "m_newsletter",
+        "message_xbTPLw",
         "m_livraison",
         "m_paiement",
         "m_retour"
