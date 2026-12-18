@@ -209,15 +209,15 @@
     "avis_verts": {
       "type": "testimonials",
       "blocks": {
-        "testimonial_jdgMar": {
+        "testimonial_jdgSan": {
           "type": "testimonial",
           "settings": {
             "round_avatar": true,
             "show_rating": true,
             "rating": 5,
-            "author": "Céline",
-            "title": "Ce sac est juste génial !",
-            "content": "<p><em>Ce sac est juste génial ! je l'utilise comme sac à langer, chaque chose est à sa place grâce à ses différents compartiments, tout est parfaitement organisé, et il va évoluer avec ma fille. j'adore !</em></p>"
+            "author": "Marjolaine Z.",
+            "title": "Magnifique!!! ",
+            "content": "<p><em>IL EST PARFAIT!!!!! Super pratique, trop beau, je l’aime!!&nbsp;</em></p>"
           }
         },
         "testimonial_BpQWPf": {
@@ -231,17 +231,6 @@
             "content": "<p>Ce sac à langer c'est du génie!</p>"
           }
         },
-        "testimonial_jdgSop": {
-          "type": "testimonial",
-          "settings": {
-            "round_avatar": true,
-            "show_rating": true,
-            "rating": 5,
-            "author": "Sophie L.",
-            "title": "Super découverte ! 😍",
-            "content": "<p>J'ai acheté deux ensembles lunch box + gourde, un léopard et un bleu, pour mes enfants, et ils adorent ! De mon côté, je suis tout aussi ravie : c'est joli, hyper pratique au quotidien, facile à nettoyer et surtout de très belle qualité ! Une chouette marque que j'ai découverte grâce à une amie et que je recommande sans hésiter ! Merci ! 🥰</p>"
-          }
-        },
         "testimonial_jdgFlo": {
           "type": "testimonial",
           "settings": {
@@ -253,6 +242,28 @@
             "content": "<p>Bien pensé, pratique, joli... Bref j'ai hâte de m'en servir ! L'imprimé léo est trop joli.</p>"
           }
         },
+        "testimonial_jdgMar": {
+          "type": "testimonial",
+          "settings": {
+            "round_avatar": true,
+            "show_rating": true,
+            "rating": 5,
+            "author": "Céline",
+            "title": "Ce sac est juste génial !",
+            "content": "<p><em>Ce sac est juste génial ! je l'utilise comme sac à langer, chaque chose est à sa place grâce à ses différents compartiments, tout est parfaitement organisé, et il va évoluer avec ma fille. j'adore !</em></p>"
+          }
+        },
+        "testimonial_jdgSop": {
+          "type": "testimonial",
+          "settings": {
+            "round_avatar": true,
+            "show_rating": true,
+            "rating": 5,
+            "author": "Sophie L.",
+            "title": "Super découverte ! 😍",
+            "content": "<p>J'ai acheté deux ensembles lunch box + gourde, un léopard et un bleu, pour mes enfants, et ils adorent ! De mon côté, je suis tout aussi ravie : c'est joli, hyper pratique au quotidien, facile à nettoyer et surtout de très belle qualité ! Une chouette marque que j'ai découverte grâce à une amie et que je recommande sans hésiter ! Merci ! 🥰</p>"
+          }
+        },
         "testimonial_jdgAnn": {
           "type": "testimonial",
           "settings": {
@@ -262,17 +273,6 @@
             "author": "Anne-Sophie J.",
             "title": "je ne le quitte plus!",
             "content": "<p>Format hyper pratique et j'adore le design, il m'accompagne partout!!</p>"
-          }
-        },
-        "testimonial_jdgSan": {
-          "type": "testimonial",
-          "settings": {
-            "round_avatar": true,
-            "show_rating": true,
-            "rating": 5,
-            "author": "Marjolaine Z.",
-            "title": "Magnifique!!! ",
-            "content": "<p><em>IL EST PARFAIT!!!!! Super pratique, trop beau, je l’aime!!&nbsp;</em></p>"
           }
         },
         "testimonial_jdgNic": {
@@ -453,12 +453,12 @@
         }
       },
       "block_order": [
-        "testimonial_jdgMar",
-        "testimonial_BpQWPf",
-        "testimonial_jdgSop",
-        "testimonial_jdgFlo",
-        "testimonial_jdgAnn",
         "testimonial_jdgSan",
+        "testimonial_BpQWPf",
+        "testimonial_jdgFlo",
+        "testimonial_jdgMar",
+        "testimonial_jdgSop",
+        "testimonial_jdgAnn",
         "testimonial_jdgNic",
         "testimonial_jdgElo",
         "testimonial_jdgFra",
