@@ -24,16 +24,6 @@
             "js": ""
           }
         },
-        "message_xbTPLw": {
-          "type": "message",
-          "settings": {
-            "text": "🎄Livraison offerte en point relais jusqu'au 23 décembre ✨",
-            "icon": "none",
-            "action": "none",
-            "url": "",
-            "js": ""
-          }
-        },
         "m_livraison": {
           "type": "message",
           "disabled": true,
@@ -70,7 +60,6 @@
       },
       "block_order": [
         "m_newsletter",
-        "message_xbTPLw",
         "m_livraison",
         "m_paiement",
         "m_retour"

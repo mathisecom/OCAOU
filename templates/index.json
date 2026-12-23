@@ -136,11 +136,11 @@
         "cadrage": "center",
         "cadrage_mobile": "center",
         "accroche": "",
-        "titre": "Livraison offerte",
+        "titre": "",
         "titre_taille": "grand",
         "titre_une_ligne": false,
-        "texte": "en France en point relais jusqu'au 23 déc.",
-        "bouton_texte": "Je profite",
+        "texte": "",
+        "bouton_texte": "Découvrir",
         "bouton_url": "shopify://collections/all",
         "voile": 15
       }
